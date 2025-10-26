@@ -80,7 +80,7 @@ public class FormPenghitungHari extends javax.swing.JFrame {
         jLabel2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("Aplikasi Penghitung Hari");
+        setTitle("Aplikasi Penghitung Hari ");
 
         jPanel1.setBackground(new java.awt.Color(51, 255, 204));
         jPanel1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
@@ -335,7 +335,7 @@ public class FormPenghitungHari extends javax.swing.JFrame {
     int tahun = (int) spTahun.getValue();
     java.util.Calendar cal = java.util.Calendar.getInstance();
     cal.set(tahun, bulan - 1, 1);
-    calUtama.setDate(cal.getTime());        // TODO add your handling code here:
+    calUtama.setDate(cal.getTime());       // TODO add your handling code here:
     }//GEN-LAST:event_spTahunStateChanged
 
     /**
